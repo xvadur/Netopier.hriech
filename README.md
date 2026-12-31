@@ -1,5 +1,5 @@
 # Netopier OSINT
 
-Čistý repozitár pre samostatný monitor prvotných zdrojov. Bez kódu starších pokusov.
+[Korpus médií](korpus-medii/README.md) je dátový podklad pre analýzu zachytených správ, ich revízií a časovaných prepisov.
 
-Súkromná koncepcia a mediálny korpus sa vedú mimo repozitára. Nový systém sa v tejto verzii ešte neimplementuje.
+Repozitár neobsahuje kód starých pokusov ani nový OSINT backend. Súkromná koncepcia a pracovné poznámky zostávajú mimo repozitára.

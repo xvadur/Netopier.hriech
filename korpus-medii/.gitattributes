@@ -1,0 +1,4 @@
+*.csv -text
+*.json3 -text
+*.sqlite.gz -text
+SHA256SUMS text eol=lf

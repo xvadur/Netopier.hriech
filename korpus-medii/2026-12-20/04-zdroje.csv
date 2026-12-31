@@ -1,0 +1,63 @@
+ID,zdroj,všetky záznamy,majú zhodu 80,percent zhôd,obsahuje SITA alebo TASR,má zhodu priamo s Webnoviny
+24hod,24hod.sk,28,28,100.0,28,24
+parlamentnelisty,Parlamentné listy,26,26,100.0,26,22
+webnoviny,Webnoviny.sk (SITA),44,23,52.27,1,0
+teraz,Teraz.sk (TASR),40,20,50.0,38,0
+zive,Živé.sk,54,16,29.63,17,0
+aktuality,Aktuality.sk,24,14,58.33,13,0
+hnonline,Hospodárske noviny (HNonline),87,11,12.64,2,0
+topky,Topky.sk,35,11,31.43,5,0
+k-veci-verejne,veci-verejne.sk,9,5,55.56,5,5
+k-slovenskoaktualne,slovenskoaktualne.sk,5,5,100.0,5,5
+k-slovensky-vecernik,slovensky-vecernik.sk,4,4,100.0,4,4
+startitup,Startitup,32,3,9.38,3,0
+k-skspravy,skspravy.sk,4,3,75.0,0,0
+k-slovanskenoviny,slovanskenoviny.sk,4,3,75.0,0,0
+hlavnespravy,Hlavné správy,22,2,9.09,3,2
+koktejl,Koktejl (azet.sk),8,2,25.0,2,0
+forbes,Forbes Slovensko,35,1,2.86,1,0
+pravda,Pravda,21,1,4.76,0,0
+ta3,TA3.com,7,1,14.29,0,0
+ereport,eReport,5,1,20.0,1,0
+k-oral,oral.sk,14,1,7.14,0,0
+armadnymagazin,Armádny magazín,1,1,100.0,0,0
+stvr-spravy,STVR Správy,14,0,0.0,0,0
+pravda-blog,Blogy Pravda,24,0,0.0,0,0
+k-plenum,plenum.sk,2,0,0.0,0,0
+vosveteit,Vosveteit.sk,48,0,0.0,0,0
+trnava-live,Trnava LIVE,1,0,0.0,0,0
+refresher,Refresher,14,0,0.0,1,0
+techbox,Techbox.sk,15,0,0.0,0,0
+regiony-zoznam,Zoznam Regióny,2,0,0.0,1,0
+zemavek,Zem a vek,6,0,0.0,0,0
+dennikn-blog,Blog N (Denník N),12,0,0.0,1,0
+postoj,Postoj,8,0,0.0,0,0
+pluska,Pluska.sk (Plus jeden deň),6,0,0.0,1,0
+bratislavak,Bratislavák.sk,1,0,0.0,0,0
+emefka,Emefka,13,0,0.0,0,0
+defencenews,Defence News,4,0,0.0,0,0
+interez,Interez,6,0,0.0,1,0
+podnikam,Podnikam.sk (SITA),1,0,0.0,0,0
+extraplus,Extra plus,1,0,0.0,1,0
+odzadu,Odzadu,4,0,0.0,0,0
+tyzden,Týždeň,5,0,0.0,0,0
+k-srspol,srspol.sk,1,0,0.0,0,0
+zilinak,Žilinak.sk,1,0,0.0,0,0
+mediaklik,Mediaklik,2,0,0.0,1,0
+zivot,Život (týždenník),2,0,0.0,0,0
+europa2,Rádio Európa 2,2,0,0.0,0,0
+sport,Šport.sk,2,0,0.0,0,0
+kosicednes,Košice Dnes,1,0,0.0,0,0
+podnikajte,Podnikajte.sk,8,0,0.0,0,0
+expres,Rádio Expres,2,0,0.0,0,0
+finweb,Finweb (HN),3,0,0.0,0,0
+k-belobog,belobog.sk,1,0,0.0,0,0
+k-christianitas,christianitas.sk,1,0,0.0,0,0
+denniksport,Denník Šport,1,0,0.0,1,0
+trencinak,Trenčínak.sk,1,0,0.0,0,0
+slovenka,Slovenka,1,0,0.0,0,0
+hn,Hospodárske noviny,2,0,0.0,0,0
+stvr,STVR (Slovenská televízia a rozhlas),2,0,0.0,0,0
+k-tvotv,tvotv.sk,1,0,0.0,0,0
+k-akw,akw.sk,1,0,0.0,0,0
+k-inenoviny,inenoviny.sk,1,0,0.0,0,0
